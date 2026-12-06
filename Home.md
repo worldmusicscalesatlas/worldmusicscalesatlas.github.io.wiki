@@ -1,4 +1,3 @@
-Welcome to the worldmusicscalesatlas.github.io wiki!
 # World Music Scales Atlas
 
 An independent educational and exploratory research resource for musical scales, modal systems and source-documented pitch inventories. The Atlas combines geographic exploration with interactive visualization, synthesized listening and quantitative comparison of tuning structures.
